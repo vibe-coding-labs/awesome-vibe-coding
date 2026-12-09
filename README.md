@@ -175,6 +175,8 @@ Vibe Coding是一种新型的编程方式，由AI辅助完成代码编写，让�
 
 - **[Claude Task Master](https://github.com/eyaltoledano/claude-task-master)** - 一个AI驱动的任务管理系统，可以集成到Cursor、Lovable、Windsurf、Roo等工具中。
 
+- **[ProPR](https://propr.dev/)** - 在独立的 Docker 容器和 Git 工作树中并行运行编码代理，把带标签的 GitHub Issue 转成可审查的拉取请求。
+
 ## 新闻和社交媒体
 
 > 此部分按时间倒序排列，最新条目在顶部。
