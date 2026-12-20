@@ -162,6 +162,7 @@ Vibe Coding是一种新型的编程方式，由AI辅助完成代码编写，让�
 - **[错误诊断系统](https://traceroot.ai/)** - 自动进行根因分析和补丁建议。
 
 - **[可视化代码审查](https://coldeco.ai/)** - 为AI生成的代码提供可视化检查和审查功能。
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## AI编程文档工具
 
