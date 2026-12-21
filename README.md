@@ -99,6 +99,8 @@ Vibe Coding是一种新型的编程方式，由AI辅助完成代码编写，让�
 
 - **[WebContainers开发](https://bolt.new/)** - 浏览器内全栈应用开发环境，无需本地安装。
 
+- **[Seele AI](https://www.seeles.ai/)** - 在浏览器里用自然语言生成游戏代码和素材，边试玩边调整操作手感和关卡布局。
+
 - **[自然语言应用构建器](https://lovable.dev/)** - 从文本描述快速创建全栈网络应用的无代码平台。
 
 - **[多语言云IDE](https://replit.com/ai)** - 支持多种编程语言的浏览器IDE，提供实时协作和错误修复。
