@@ -163,6 +163,8 @@ Vibe Coding是一种新型的编程方式，由AI辅助完成代码编写，让�
 
 - **[可视化代码审查](https://coldeco.ai/)** - 为AI生成的代码提供可视化检查和审查功能。
 
+- **[DSH Explore](https://dshapp.ai/plugin)** - 在 DeepSeek Harness 对话里搜索交互案例，侧栏试玩后把支持改编的作品带入新会话，起草带原作者信息的提示词。
+
 ## AI编程文档工具
 
 - **[CodeGuide](https://www.codeguide.dev/)** - 为AI编码项目创建详细文档。
